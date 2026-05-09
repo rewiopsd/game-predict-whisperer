@@ -1,2 +1,5 @@
-# game-predict-whisperer
-Game Predict Whisperer - Advanced Esports AI Predictor for CDL &amp; Valorant (80%+ win rate quantum model)
+# Game Predict Whisperer
+
+Advanced AI-powered esports predictor for Call of Duty League (CDL) and Valorant. Built for 80%+ win rate accuracy using 30+ quantum-level factors.
+
+Live at: https://game-predict-whisperer.lovable.app/
